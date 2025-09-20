@@ -4,7 +4,7 @@ from pydantic import BaseModel
 import google.generativeai as genai
 import os
 
-GOOGLE_API_KEY = "AIzaSyCJpqMcwmzK16I4cbdU3wVGlZZH-OnIwuk"
+GOOGLE_API_KEY = "AIzaSyBufiHWsUNcTq3-g27Pn1BfsvgH-vz3XI8"
 genai.configure(api_key=GOOGLE_API_KEY)
 
 app = FastAPI()
